@@ -1,3 +1,4 @@
+#Автор: Слепнёв Даниил
 import datetime
 
 class Habit:

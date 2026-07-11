@@ -1,0 +1,13 @@
+{
+  "user": {
+    "username": "Tester",
+    "level": 1,
+    "experience": 0,
+    "skills": {
+      "Спорт": 1,
+      "Интеллект": 1,
+      "Быт": 1
+    }
+  },
+  "habits": []
+}

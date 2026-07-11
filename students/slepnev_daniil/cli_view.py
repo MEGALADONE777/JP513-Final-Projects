@@ -1,4 +1,4 @@
-
+#Автор: Слепнёв Даниил
 def print_calendar_grind(progress_data: dict):
     days = progress_data["days"]
     matrix = progress_data["matrix"]

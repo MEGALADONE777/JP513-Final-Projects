@@ -1,3 +1,4 @@
+#Автор: Слепнёв Даниил
 from datetime import date
 import json
 import os
